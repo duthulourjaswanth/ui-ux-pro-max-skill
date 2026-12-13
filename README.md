@@ -1,3 +1,16 @@
+## About this repo
+
+**UI UX Pro Max** is a design skill for AI coding assistants (Claude Code, Cursor, Codex, Gemini CLI, Copilot, Antigravity and many more). When you ask for a page or an app screen, it first works out a full design system for that kind of business: page layout pattern, visual style, colour palette, font pairing, effects, what to avoid, and a checklist to run before delivery. Then the AI builds with it. For example, "a landing page for my beauty spa" gets a soft, calming style, a pink/sage/gold palette and elegant fonts.
+
+- **What it's for:** making client websites look right for their industry (clinics, spas, fragrance and luxury brands, food brands like GRAANS) instead of generic AI design.
+- **What's inside:** 194 product types with industry rules, 80 searchable styles, 194 colour palettes, 74 font pairings, 34 landing-page patterns, and guidelines for 22 tech stacks (HTML + Tailwind, React, Next.js, shadcn/ui, Vue, Flutter and more).
+- **How to install (Claude Code):** `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill`, then `/plugin install ui-ux-pro-max@ui-ux-pro-max-skill`. For other tools: `npm install -g ui-ux-pro-max-cli`, then `uipro init --ai claude` (or cursor, codex, gemini…).
+- **How to use:** just ask, e.g. "build a landing page for a dermatology clinic in Doha", and it applies the matching design system.
+- **Good to know:** free and open source (MIT); a paid premium version also exists. Your private **Claude-** repo already holds an older copy of this skill, so this fork is the up-to-date version.
+- **Folders:** skills, website. Forked from [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).
+
+---
+
 # [UI UX Pro Max](https://uupm.cc)
 
 <p align="center">
